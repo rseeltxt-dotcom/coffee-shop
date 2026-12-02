@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">Coffee Shop</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact">
+      <h2>Contact Us</h2>
+      <p>Questions, feedback, or want to book a table? Send us a message and we will reply soon.</p>
+     <p>Email: <a href="mailto:coffeeshop.team@gmail.com">Email Us</a></p>
+    <p>Phone: <a href="tel:+966501234567">Call Us</a></p>
+      <form action="#" method="get">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your full name" required minlength="2">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="phone">Phone</label>
+       <input id="phone" name="phone" type="tel" placeholder=" 0501234567" required minlength="9">
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="question">General question</option>
+          <option value="booking">Table booking</option>
+          <option value="feedback">Feedback</option>
+        </select>
+
+        <label for="date">Visit date (for bookings)</label>
+        <input id="date" name="date" type="date">
+
+        <label for="guests">Number of guests</label>
+        <input id="guests" name="guests" type="number" min="1" max="8" value="1">
+
+        <fieldset>
+          <legend>Preferred contact method</legend>
+          <label><input type="radio" name="contact" value="email" checked> Email</label>
+          <label><input type="radio" name="contact" value="phone"> Phone</label>
+        </fieldset>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Coffee Shop. Student project for DGD113 Web Page Design.</p>
+  </footer>
+
+</body>
+</html>
