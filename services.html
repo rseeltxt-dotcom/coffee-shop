@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Products</title>
+    <!-- Link to the main project CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Custom styles for the services page using Flexbox */
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #4a3525;
+        }
+        /* Applying Flexbox to the services section */
+        .services-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        .service-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 300px;
+            padding: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .service-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 6px;
+            background-color: #f3f3f3;
+        }
+        /* Table styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: #fff;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #6f4e37;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav style="background: #333; color: #fff; padding: 15px; text-align: center;">
+            <a href="index.html" style="color: white; margin: 0 15px; text-decoration: none;">Home</a>
+            <a href="about.html" style="color: white; margin: 0 15px; text-decoration: none;">About Us</a>
+            <a href="services.html" style="color: white; margin: 0 15px; text-decoration: none; font-weight: bold;">Services</a>
+            <a href="contact.html" style="color: white; margin: 0 15px; text-decoration: none;">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Our Cafe Services & Products</h2>
+
+        <!-- Flexbox layout cards using project SVG images and alt texts -->
+        <div class="services-flex">
+            <div class="service-card">
+                <img src="images/coffee.svg" alt="Vector illustration of a specialty coffee cup">
+                <h3>Specialty Coffee</h3>
+                <!-- List (ul) -->
+                <ul>
+                    <li>Rich and flavorful espresso</li>
+                    <li>Fresh milk latte</li>
+                    <li>Selected coffee beans</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <img src="images/dessert.svg" alt="Vector illustration of desserts and bakery items">
+                <h3>Sweets & Bakery</h3>
+                <ul>
+                    <li>Fresh French croissant</li>
+                    <li>Strawberry cheesecake</li>
+                    <li>Soft and crunchy cookies</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <img src="images/latte.svg" alt="Vector illustration of a latte beverage">
+                <h3>Signature Drinks</h3>
+                <ul>
+                    <li>Iced Spanish Latte</li>
+                    <li>Caramel Macchiato</li>
+                    <li>Cold Brew</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Required Table -->
+        <h2>Prices & Packages Table</h2>
+        <table>
+            <tr>
+                <th>Service / Product</th>
+                <th>Description</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Hot Beverage (Large)</td>
+                <td>Any specialty coffee of your choice</td>
+                <td>18 SAR</td>
+            </tr>
+            <tr>
+                <td>Taste Box (Delivery)</td>
+                <td>Mini cake assortment with 4 coffee cups</td>
+                <td>75 SAR</td>
+            </tr>
+        </table>
+    </main>
+
+    <footer style="background: #333; color: white; text-align: center; padding: 10px; margin-top: 40px;">
+        <p>All Rights Reserved &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
+        
