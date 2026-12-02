@@ -1,0 +1,72 @@
+/* Contact page styles - uses the Coffee Shop colors from style.css */
+
+.contact {
+  padding: 40px;
+}
+
+.contact a {
+  color: #6f4e37;
+}
+
+.contact fieldset {
+  max-width: 450px;
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: 2px solid #d9c5b2;
+  border-radius: 6px;
+}
+
+.contact legend {
+  padding: 0 8px;
+  font-weight: bold;
+  color: #3b2a20;
+}
+
+.contact fieldset label {
+  display: inline-block;
+  margin-top: 0;
+  margin-right: 20px;
+  font-weight: normal;
+}
+
+.contact input[type="radio"] {
+  width: auto;
+  margin-right: 6px;
+}
+
+/* Visible keyboard focus */
+.contact input:focus-visible,
+.contact select:focus-visible,
+.contact textarea:focus-visible,
+.contact button:focus-visible {
+  outline: 3px solid #6f4e37;
+  outline-offset: 2px;
+}
+
+/* Validation states */
+.contact input:focus:invalid,
+.contact textarea:focus:invalid {
+  border-color: #b42318;
+}
+
+.contact input:focus:valid,
+.contact textarea:focus:valid {
+  border-color: #287a52;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .contact {
+    padding: 30px 20px;
+  }
+  
+  .contact input,
+  .contact select,
+  .contact textarea {
+    max-width: 100%;
+  }
+  
+  .contact button {
+    width: 100%;
+  }
+}
